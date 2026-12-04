@@ -3,9 +3,11 @@ package com.juleswhite.module1;
 import java.util.ArrayList;
 import java.util.List;
 
+import io.github.ollama4j.exceptions.OllamaException;
+
 public class MemoryExample {
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws OllamaException {
         LLM llm = new LLM();
 
         // First request

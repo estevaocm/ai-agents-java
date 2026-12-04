@@ -6,6 +6,8 @@ import java.nio.file.Files;
 import java.util.*;
 import com.fasterxml.jackson.databind.ObjectMapper;
 
+import io.github.ollama4j.exceptions.OllamaException;
+
 public class AgentLoop {
 
     private static final int MAX_ITERATIONS = 10;
@@ -38,7 +40,7 @@ public class AgentLoop {
                 """));
     }
 
-    public void run(String userRequest, LLM llm) throws IOException {
+    public void run(String userRequest, LLM llm) throws IOException, OllamaException {
         int iterations = 0;
 
         memory.add(new Message("user", userRequest));
